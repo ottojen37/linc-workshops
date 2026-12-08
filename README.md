@@ -20,5 +20,8 @@ It seems like Monte Carlo simulations are a big part of what is done in the actu
 when it comes to data analysis and quantitative finance, so implementing it in the final project
 might be a good idea, in order to learn.
 
+It might be a good idea implementing some volatility-model that we learnt about today,
+but i will have to read up more on the theory about the models first.
+
 I had a little hard time with the last cell of the notebook, I believe my result is a little bit wrong.
 I might have to change that later on.
